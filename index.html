@@ -16,7 +16,10 @@
   ul { padding-left: 1.2em; margin: 0; }
   li { margin: 6px 0; }
   a { color: #9ec1ff; }
-  .works a { display: block; padding: 14px 16px; margin: 10px 0; border: 1px solid #262c35; border-radius: 10px; text-decoration: none; color: #e8eaed; background: #12161c; }
+  .works { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .works a { display: block; overflow: hidden; border: 1px solid #262c35; border-radius: 10px; text-decoration: none; color: #e8eaed; background: #12161c; }
+  .works img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #1a2029; }
+  .works .label { display: block; padding: 10px 14px 12px; }
   .works a span { color: #8fa3bf; font-size: .9rem; }
   .cta { display: inline-block; margin-top: 16px; padding: 12px 22px; border-radius: 999px; background: #e8eaed; color: #0b0d10; font-weight: 600; text-decoration: none; }
   footer { margin-top: 56px; color: #77828f; font-size: .9rem; }
@@ -41,9 +44,9 @@
 
   <h2>Selected works</h2>
   <div class="works">
-    <a href="https://www.youtube.com/watch?v=9ay0cVabyrs">footstep 02 <span>— December 2026</span></a>
-    <a href="https://www.youtube.com/watch?v=iQpiu09WSBw">layered plastic <span>— October 2024</span></a>
-    <a href="https://www.youtube.com/watch?v=OZRcvfVuehI">ebbing, flowing <span>— October 2024</span></a>
+    <a href="https://www.youtube.com/watch?v=9ay0cVabyrs"><img src="https://i.ytimg.com/vi/9ay0cVabyrs/hqdefault.jpg" alt="footstep 02"><span class="label">footstep 02 <span>— December 2026</span></span></a>
+    <a href="https://www.youtube.com/watch?v=iQpiu09WSBw"><img src="https://i.ytimg.com/vi/iQpiu09WSBw/hqdefault.jpg" alt="layered plastic"><span class="label">layered plastic <span>— October 2024</span></span></a>
+    <a href="https://www.youtube.com/watch?v=OZRcvfVuehI"><img src="https://i.ytimg.com/vi/OZRcvfVuehI/hqdefault.jpg" alt="ebbing, flowing"><span class="label">ebbing, flowing <span>— October 2024</span></span></a>
   </div>
 
   <h2>Background</h2>
